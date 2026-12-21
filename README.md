@@ -4,6 +4,8 @@ Computer science student who likes making the boring parts of computing run by t
 
 - Contact me: [corbacho.alejandro@proton.me](mailto:corbacho.alejandro@proton.me) or [alejandro.corbacho@alejandrocorbacho.dev](mailto:alejandro.corbacho@alejandrocorbacho.dev)
 
+I’m interested in web security and responsible vulnerability disclosure. My work in this field has been recognized in the [EducaMadrid Hall of Fame](https://www.educa2.madrid.org/.well-known/halloffame.html).
+
 ## Best Project (For the moment :)
 <p>
  <a href="https://github.com/AlejandroCorbacho/Local-Music-Server"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlejandroCorbacho&repo=Local-Music-Server&theme=transparent&hide_border=true&title_color=0969da&text_color=656d76&icon_color=0969da" alt="Local-Music-Server"></a>
@@ -32,10 +34,6 @@ Computer science student who likes making the boring parts of computing run by t
 <picture>
   <img alt="Docker" src="https://skillicons.dev/icons?i=docker&theme=dark" />
 </picture>
-
-## About Me
-
-I’m interested in web security and responsible vulnerability disclosure. My work in this field has been recognized in the [EducaMadrid Hall of Fame](https://www.educa2.madrid.org/.well-known/halloffame.html).
 
 ## Contributions
 
