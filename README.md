@@ -33,6 +33,10 @@ Computer science student who likes making the boring parts of computing run by t
   <img alt="Docker" src="https://skillicons.dev/icons?i=docker&theme=dark" />
 </picture>
 
+## About Me
+
+I’m interested in web security and responsible vulnerability disclosure. My work in this field has been recognized in the [EducaMadrid Hall of Fame](https://www.educa2.madrid.org/.well-known/halloffame.html).
+
 ## Contributions
 
 <picture>
