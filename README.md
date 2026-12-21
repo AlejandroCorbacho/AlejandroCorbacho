@@ -26,7 +26,7 @@ I’m interested in web security and responsible vulnerability disclosure. My wo
 **Tools & environment:**
 
 <picture>
-  <img alt="Linux,Arch,Fedora,Neovim,GitHub" src="https://skillicons.dev/icons?i=linux,arch,redhat,debian,neovim,vscodium,github&theme=dark" />
+  <img alt="Linux,Arch,Fedora,Neovim,GitHub" src="https://skillicons.dev/icons?i=linux,arch,redhat,debian,neovim,vscodium,github,git&theme=dark" />
 </picture>
 
 **Infrastructure & data:**
